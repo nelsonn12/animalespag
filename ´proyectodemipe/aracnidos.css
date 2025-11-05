@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f1eb;
+    color: #222;
+}
+
+header {
+    text-align: center;
+    background-color: #3d2f26;
+    color: white;
+    padding: 1.5rem;
+}
+
+main {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.aracnido {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.aracnido.invertido {
+    flex-direction: row-reverse;
+}
+
+.aracnido img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.descripcion {
+    max-width: 600px;
+}
+
+.descripcion h2 {
+    margin-bottom: 0.5rem;
+}
+
+.descripcion p {
+    line-height: 1.5;
+}
+
+footer {
+    text-align: center;
+    background-color: #3d2f26;
+    color: white;
+    padding: 1rem;
+    margin-top: 2rem;
+}
